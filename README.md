@@ -50,13 +50,10 @@ The dataset includes:
 
 ## ⚙️ Installation
 
-1. Clone the repository:
-   git clone https://github.com/your-username/crop-yield-prediction.git
-
-2. Navigate to the project folder:
+1. Navigate to the project folder:
    cd crop-yield-prediction
 
-3. Install dependencies:
+2. Install dependencies:
    pip install -r requirements.txt
 
 ▶️ Usage
